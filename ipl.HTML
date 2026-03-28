@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>IPL Website</title>
+<style>
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f6f9;
+}
+
+/* Navigation */
+nav{
+    background:#0f172a;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+/* Hide all pages */
+.page{
+    display:none;
+    padding:40px 20px;
+}
+
+/* Show selected page */
+#home:target,
+#teams:target,
+#scorecard:target,
+#news:target{
+    display:block;
+}
+
+/* Default page */
+body:not(:has(:target)) #home{
+    display:block;
+}
+
+/* Team Cards */
+.team-card{
+    display:flex;
+    align-items:center;
+    background:white;
+    margin-bottom:15px;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+.team-card img{
+    width:80px;
+    height:80px;
+    margin-right:20px;
+}
+
+.box{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.news-item{
+    margin-bottom:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#teams">Teams</a>
+    <a href="#scorecard">Scorecard</a>
+    <a href="#news">News</a>
+</nav>
+
+<!-- HOME PAGE -->
+<div id="home" class="page">
+    <h1>Welcome to IPL Website</h1>
+    <p>Indian Premier League Fan Page</p>
+</div>
+
+<!-- TEAMS PAGE -->
+<div id="teams" class="page">
+<h2>IPL Teams</h2>
+<div class="team-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/d/d4/Royal_Challengers_Bengaluru_Logo.svg">
+<div>
+<h4>Royal Challengers Bangalore</h4>
+<p>Main Players: Virat Kohli, Faf du Plessis, Glenn Maxwell</p>
+</div>
+</div>
+
+<div class="team-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/2/2b/Chennai_Super_Kings_Logo.svg">
+<div>
+<h4>Chennai Super Kings</h4>
+<p>Main Players: MS Dhoni, Ravindra Jadeja, Ruturaj Gaikwad</p>
+</div>
+</div>
+
+<div class="team-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/c/cd/Mumbai_Indians_Logo.svg">
+<div>
+<h4>Mumbai Indians</h4>
+<p>Main Players: Rohit Sharma, Jasprit Bumrah, Suryakumar Yadav</p>
+</div>
+</div>
+
+<div class="team-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/4/4c/Kolkata_Knight_Riders_Logo.svg">
+<div>
+<h4>Kolkata Knight Riders</h4>
+<p>Main Players: Andre Russell, Shreyas Iyer, Sunil Narine</p>
+</div>
+</div>
+
+<div class="team-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/2/2f/Delhi_Capitals.svg">
+<div>
+<h4>Delhi Capitals</h4>
+<p>Main Players: Rishabh Pant, David Warner, Axar Patel</p>
+</div>
+</div>
+
+<div class="team-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/thumb/5/5c/This_is_the_logo_for_Rajasthan_Royals%2C_a_cricket_team_playing_in_the_Indian_Premier_League_%28IPL%29.svg/500px-This_is_the_logo_for_Rajasthan_Royals%2C_a_cricket_team_playing_in_the_Indian_Premier_League_%28IPL%29.svg.png">
+<div>
+<h4>Rajasthan Royals</h4>
+<p>Main Players: Sanju Samson, Jos Buttler, Yuzvendra Chahal</p>
+</div>
+</div>
+
+<div class="team-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/5/51/Sunrisers_Hyderabad_Logo.svg">
+<div>
+<h4>Sunrisers Hyderabad</h4>
+<p>Main Players: Pat Cummins, Heinrich Klaasen, Bhuvneshwar Kumar</p>
+</div>
+</div>
+
+<div class="team-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/d/d4/Punjab_Kings_Logo.svg">
+<div>
+<h4>Punjab Kings</h4>
+<p>Main Players: Shikhar Dhawan, Sam Curran, Liam Livingstone</p>
+</div>
+</div>
+
+<div class="team-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/0/09/Gujarat_Titans_Logo.svg">
+<div>
+<h4>Gujarat Titans</h4>
+<p>Main Players: Shubman Gill, Rashid Khan, David Miller</p>
+</div>
+</div>
+
+<div class="team-card">
+<img src="https://upload.wikimedia.org/wikipedia/en/a/a9/Lucknow_Super_Giants_IPL_Logo.svg">
+<div>
+<h4>Lucknow Super Giants</h4>
+<p>Main Players: KL Rahul, Nicholas Pooran, Marcus Stoinis</p>
+</div>
+</div>
+
+</div>
+
+<div id="scorecard" class="page">
+<div class="box">
+<h2>Live Scorecard</h2>
+<p><strong>RCB:</strong> 182/5 (20 Overs)</p>
+<p><strong>CSK:</strong> 175/8 (20 Overs)</p>
+<p><strong>Result:</strong> RCB won by 7 runs</p>
+</div>
+</div>
+
+<div id="news" class="page">
+<div class="box">
+<h2>Latest IPL News</h2>
+<div class="news-item">• Dhoni leads CSK to thrilling victory.</div>
+<div class="news-item">• Kohli scores brilliant century.</div>
+<div class="news-item">• Gujarat Titans dominate the table.</div>
+</div>
+</div>
+
+</body>
+</html>
